@@ -1,0 +1,2 @@
+SmartRemote X Portfolio V2
+Open index.html in a browser. Keep all files and assets together. No internet required. The MP4 is a silent, captioned technical animation using actual photos, not live test footage. The interactive remote is a simulation. Circuit diagrams are logical wiring, not measured pin verification. Firmware reference is the earlier Camera Edition, before manual DTH updates. No physical hardware tests were performed during website creation.

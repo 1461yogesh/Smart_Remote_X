@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:04.000
+One phone. Multiple appliances.. An ESP32-based universal infrared remote.
+
+00:00:04.000 --> 00:00:09.000
+01 / Capture the original remote. The VS1838B receives the modulated infrared signal.
+
+00:00:09.000 --> 00:00:14.000
+02 / Decode and store. The receiver ESP32 identifies NEC, address and command.
+
+00:00:14.000 --> 00:00:19.000
+03 / Tap the dashboard. A phone sends the selected command over local Wi-Fi.
+
+00:00:19.000 --> 00:00:24.000
+04 / Reproduce infrared. The transmitter ESP32 drives the IR LED on GPIO 26.
+
+00:00:24.000 --> 00:00:30.000
+05 / Compatible appliance responds. Illustration: a matching set-top box selects channel 9.
+
