@@ -1,4 +1,4 @@
-# 📡 SmartRemote X
+# 📡 Smart Remote X
 
 **An ESP32-Based IoT Universal Infrared (IR) Remote Control System.**
 
